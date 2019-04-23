@@ -1,7 +1,7 @@
-# add Intel server to the list of repositories
-'''
+- add Intel server to the list of repositories
+```
 sudo sh -c 'echo "deb http://realsense-hw-public.s3.amazonaws.com/Debian/apt-repo xenial main" | sudo tee /etc/apt/sources.list.d/realsense-public.list'
-'''
+```
 
-# Register the sever's public Key
-'sudo apt-key adv –keyserver keys.gnupg.net –sudo apt-get install librealsense2-dbgrecv-key 6F3EFCDE'
+- Register the sever's public Key
+`sudo apt-key adv –keyserver keys.gnupg.net –sudo apt-get install librealsense2-dbgrecv-key 6F3EFCDE`
