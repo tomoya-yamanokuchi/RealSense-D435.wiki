@@ -7,3 +7,14 @@ sudo sh -c 'echo "deb http://realsense-hw-public.s3.amazonaws.com/Debian/apt-rep
 ```
 sudo apt-key adv –keyserver keys.gnupg.net –sudo apt-get install librealsense2-dbgrecv-key 6F3EFCDE
 ```
+
+- Update list of repositories and usable packages
+```
+sudo apt update
+```
+
+- The below two lines will deploy librealsense2 udev rules, build and activate kernel modules, runtime library and executable demos and tools.
+```
+sudo apt install librealsense2-dkms
+sudo apt install librealsense2-utils
+```
