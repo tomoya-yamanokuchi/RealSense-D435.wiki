@@ -32,8 +32,3 @@ modinfo uvcvideo | grep "version:"
 ```
 sudo apt install librealsense2-dev librealsense2-dbg
 ```
-
-- reboot 
-```
-reboot
-```
