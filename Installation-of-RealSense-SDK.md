@@ -1,4 +1,4 @@
-- add Intel server to the list of repositories
+- Add Intel server to the list of repositories
 ```
 sudo sh -c 'echo "deb http://realsense-hw-public.s3.amazonaws.com/Debian/apt-repo xenial main" | sudo tee /etc/apt/sources.list.d/realsense-public.list'
 ```
