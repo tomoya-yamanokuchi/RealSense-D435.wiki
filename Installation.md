@@ -18,3 +18,14 @@ sudo apt update
 sudo apt install librealsense2-dkms
 sudo apt install librealsense2-utils
 ```
+
+- Optionally install the developer and debug packages
+```
+sudo apt install librealsense2-dev
+sudo apt install librealsense2-dbg
+```
+
+- reboot 
+```
+reboot
+```
